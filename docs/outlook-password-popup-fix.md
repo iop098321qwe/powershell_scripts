@@ -20,10 +20,10 @@ not reset passwords or clear cached credentials.
 PowerShell session:
 
 ```powershell
-irm 'https://raw.githubusercontent.com/iop098321qwe/powershell_scripts/develop/outlook_password_popup_fix.ps1' -ErrorAction Stop | iex
+irm 'https://raw.githubusercontent.com/iop098321qwe/powershell_scripts/main/outlook_password_popup_fix.ps1' | iex
 ```
 
-!!! warning "The command runs the current code on `develop`"
+!!! warning "The command runs the current code on `main`"
     `irm` downloads the script and `iex` runs it immediately with your current
     privileges. To run an exact version you have reviewed, save that version
     locally and use the command below.
@@ -83,4 +83,4 @@ original values and types, or note that they are absent, before applying the
 fix. To undo it, restore the original values for each affected profile and
 remove only the values that were previously absent. Restart Outlook afterward.
 
-[source]: https://github.com/iop098321qwe/powershell_scripts/blob/develop/outlook_password_popup_fix.ps1
+[source]: https://github.com/iop098321qwe/powershell_scripts/blob/main/outlook_password_popup_fix.ps1

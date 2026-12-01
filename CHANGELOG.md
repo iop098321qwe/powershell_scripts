@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [0.0.8](https://github.com/iop098321qwe/powershell_scripts/compare/v0.0.7...v0.0.8) (2026-12-01)
+
+### Features
+
+* **script:** add outlook_password_popup_fix.ps1 script ([203b850](https://github.com/iop098321qwe/powershell_scripts/commit/203b8504e1f46da75376bfbe25ad9710615566bc))
+
 ## [0.0.7](https://github.com/iop098321qwe/powershell_scripts/compare/v0.0.6...v0.0.7) (2026-10-29)
 
 ### Features
