@@ -37,17 +37,18 @@ copyright = """
 Copyright &copy; 2026 The authors
 """
 
-# Zensical supports both implicit navigation and explicitly defined navigation.
-# If you decide not to define a navigation here then Zensical will simply
-# derive the navigation structure from the directory structure of your
-# "docs_dir". The definition below demonstrates how a navigation structure
-# can be defined using TOML syntax.
-#
 # Read more: https://zensical.org/docs/setup/navigation/
-# nav = [
-#   { "Get started" = "index.md" },
-#   { "Markdown in 5min" = "markdown.md" },
-# ]
+nav = [
+    { "Home" = "README.md" },
+    { "Scripts" = [
+        "scripts.md",
+        "disable-ad-user.md",
+        "outlook-password-popup-fix.md",
+        "personal-windows-setup.md",
+        "scheduled-task-service-restarter.md",
+    ] },
+    { "Changelog" = "CHANGELOG.md" },
+]
 
 # With the "extra_css" option you can add your own CSS styling to customize
 # your Zensical project according to your needs. You can add any number of

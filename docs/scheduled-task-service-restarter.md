@@ -39,8 +39,9 @@ session or from the same account that the task will use.
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File "C:\Scripts\scheduled_task_service_restarter.ps1"
 ```
 
-If the service is already running, the script exits without changing it. To
-confirm the restart path, stop the service first, then run the script again.
+If the service is already running or is in any state other than `Stopped`,
+the script exits without changing it. To test the start path, use a service
+that can safely be stopped, stop it, and run the script again.
 
 ## Create a Scheduled Task in Task Scheduler
 
